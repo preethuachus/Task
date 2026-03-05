@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Welcome</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #4e73df, #1cc88a);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .card {
+            background: white;
+            padding: 40px;
+            width: 360px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+
+        h2 {
+            margin-bottom: 10px;
+        }
+
+        p {
+            color: gray;
+            margin-bottom: 25px;
+        }
+
+        .btn-login {
+            display: block;
+            width: 100%;
+            padding: 12px;
+            background: #1cc88a;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn-login:hover {
+            background: #17a673;
+        }
+
+        .register-section {
+            margin-top: 25px;
+        }
+
+        .register-section a {
+            display: block;
+            margin-top: 8px;
+            text-decoration: none;
+            color: #4e73df;
+            font-weight: bold;
+        }
+
+        .register-section a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="card">
+    <h2>Welcome</h2>
+    <p>Please login to continue</p>
+
+    <!-- Login Button -->
+    <a href="{% url 'login_view' %}" class="btn-login">Login</a>
+
+    <!-- Register Options -->
+    <div class="register-section">
+        <p>Don’t have an account?</p>
+
+        <a href="{% url 'register_student' %}">Register as Student</a>
+        <a href="{% url 'register_staff' %}">Register as Staff</a>
+        <a href="{% url 'register_admin' %}">Register as Admin</a>
+    </div>
+</div>
+
+</body>
+</html>
